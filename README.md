@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Vedant Yadav 👋
 
-<!--
-**yvedant45-cloud/yvedant45-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Business Analytics Enthusiast
 
-Here are some ideas to get you started:
+I'm passionate about using data to solve business problems, identify meaningful patterns, and generate actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building my skills in data analytics, statistical analysis, and business intelligence.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Excel
+- **Data Visualization:** Microsoft Power BI, Matplotlib
+- **Analytics:** Statistics, Exploratory Data Analysis (EDA), Business Analytics
+
+## 📊 Featured Projects
+
+### 1. Netflix Content Analytics Dashboard
+**Tools:** Microsoft Power BI
+
+- Developed an interactive dashboard to analyze Netflix's content library.
+- Explored content distribution, genres, ratings, and release trends.
+- Created visualizations to communicate key findings.
+
+[View Project](https://github.com/yvedant45-cloud/Netflix-Content-Analytics-Dashboard)
+
+### 2. FedEx Logistics Performance Analysis
+**Tools:** Python, Pandas, NumPy, Matplotlib
+
+- Performed exploratory data analysis on logistics and supply chain data.
+- Analyzed operational performance and identified patterns.
+- Used Python for data analysis and visualization.
+
+[View Project](https://github.com/yvedant45-cloud/fedex-logistics-performance-analysis)
+
+## 🌱 Currently Learning
+
+- Advanced SQL
+- Excel for Data Analytics
+- Power BI & DAX
+- Business Analytics
+
+## 🎯 Career Interests
+
+Data Analytics | Business Analytics | Business Intelligence | Data Science
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Vedant Yadav](https://www.linkedin.com/in/vedant-yadav-15697a28a/)
+- **GitHub:** [yvedant45-cloud](https://github.com/yvedant45-cloud)
